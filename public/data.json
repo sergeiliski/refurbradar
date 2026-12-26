@@ -14,7 +14,7 @@
       "nano": false,
       "grade": "Fair",
       "battery": null,
-      "price": 549,
+      "price": 618,
       "history": [
         [
           "2026-11-25",
@@ -107,10 +107,14 @@
         [
           "2026-12-25",
           549
+        ],
+        [
+          "2026-12-26",
+          618
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "ef20e8dd-bcbf-4d94-8933-15f59560b9b9:Good": {
       "id": "ef20e8dd-bcbf-4d94-8933-15f59560b9b9:Good",
@@ -167,10 +171,14 @@
         [
           "2026-12-23",
           681
+        ],
+        [
+          "2026-12-26",
+          681
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "ef20e8dd-bcbf-4d94-8933-15f59560b9b9:Excellent": {
       "id": "ef20e8dd-bcbf-4d94-8933-15f59560b9b9:Excellent",
@@ -186,7 +194,7 @@
       "nano": false,
       "grade": "Excellent",
       "battery": null,
-      "price": 636,
+      "price": 723,
       "history": [
         [
           "2026-11-25",
@@ -227,10 +235,14 @@
         [
           "2026-12-23",
           636
+        ],
+        [
+          "2026-12-26",
+          723
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "d127981d-6d36-4574-b56d-8dae62077f4a:Fair": {
       "id": "d127981d-6d36-4574-b56d-8dae62077f4a:Fair",
@@ -366,7 +378,7 @@
       "nano": false,
       "grade": "Fair",
       "battery": null,
-      "price": 427,
+      "price": 449,
       "history": [
         [
           "2026-11-25",
@@ -463,10 +475,14 @@
         [
           "2026-12-25",
           427
+        ],
+        [
+          "2026-12-26",
+          449
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "8948b82c-f746-4be0-a8b0-0758b1dc4acc:Good": {
       "id": "8948b82c-f746-4be0-a8b0-0758b1dc4acc:Good",
@@ -482,7 +498,7 @@
       "nano": false,
       "grade": "Good",
       "battery": null,
-      "price": 561,
+      "price": 508,
       "history": [
         [
           "2026-11-25",
@@ -535,10 +551,14 @@
         [
           "2026-12-23",
           561
+        ],
+        [
+          "2026-12-26",
+          508
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "8948b82c-f746-4be0-a8b0-0758b1dc4acc:Excellent": {
       "id": "8948b82c-f746-4be0-a8b0-0758b1dc4acc:Excellent",
@@ -554,7 +574,7 @@
       "nano": false,
       "grade": "Excellent",
       "battery": null,
-      "price": 574,
+      "price": 610,
       "history": [
         [
           "2026-11-25",
@@ -603,10 +623,14 @@
         [
           "2026-12-23",
           574
+        ],
+        [
+          "2026-12-26",
+          610
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "97eeef5e-b6b3-41df-80b2-94a913ea0cb0:Fair": {
       "id": "97eeef5e-b6b3-41df-80b2-94a913ea0cb0:Fair",
@@ -894,7 +918,7 @@
       "nano": false,
       "grade": "Fair",
       "battery": null,
-      "price": 878,
+      "price": 811,
       "history": [
         [
           "2026-11-25",
@@ -995,10 +1019,14 @@
         [
           "2026-12-25",
           878
+        ],
+        [
+          "2026-12-26",
+          811
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "1e1ec3c9-c221-4651-870c-74d2c8c28a3c:Fair": {
       "id": "1e1ec3c9-c221-4651-870c-74d2c8c28a3c:Fair",
@@ -1103,10 +1131,14 @@
         [
           "2026-12-25",
           649
+        ],
+        [
+          "2026-12-26",
+          649
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "937c5a73-b367-4bc7-a817-c05f66c84572:Fair": {
       "id": "937c5a73-b367-4bc7-a817-c05f66c84572:Fair",
@@ -1451,10 +1483,14 @@
         [
           "2026-12-25",
           1319
+        ],
+        [
+          "2026-12-26",
+          1319
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "e5c0062d-0963-4df9-ac70-9674edb60225:Excellent": {
       "id": "e5c0062d-0963-4df9-ac70-9674edb60225:Excellent",
@@ -1639,10 +1675,14 @@
         [
           "2026-12-25",
           925
+        ],
+        [
+          "2026-12-26",
+          925
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "5ba06843-3bbd-4a18-8fd2-4df36e4516f8:Excellent": {
       "id": "5ba06843-3bbd-4a18-8fd2-4df36e4516f8:Excellent",
@@ -2035,10 +2075,14 @@
         [
           "2026-12-25",
           3129
+        ],
+        [
+          "2026-12-26",
+          3129
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "002916e0-120d-449a-bd30-022527c26607:Fair": {
       "id": "002916e0-120d-449a-bd30-022527c26607:Fair",
@@ -2094,7 +2138,7 @@
       "nano": false,
       "grade": "Fair",
       "battery": null,
-      "price": 2249,
+      "price": 2236,
       "history": [
         [
           "2026-11-25",
@@ -2135,10 +2179,14 @@
         [
           "2026-12-25",
           2249
+        ],
+        [
+          "2026-12-26",
+          2236
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "cccbd654-810c-4942-bb2c-067885e446a7:Excellent": {
       "id": "cccbd654-810c-4942-bb2c-067885e446a7:Excellent",
@@ -2571,10 +2619,14 @@
         [
           "2026-12-23",
           682
+        ],
+        [
+          "2026-12-26",
+          682
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "4c1f0d97-97ce-4f8c-8910-3522a2adcbde:Fair": {
       "id": "4c1f0d97-97ce-4f8c-8910-3522a2adcbde:Fair",
@@ -2822,7 +2874,7 @@
       "nano": false,
       "grade": "Fair",
       "battery": null,
-      "price": 504,
+      "price": 455,
       "history": [
         [
           "2026-11-25",
@@ -2867,10 +2919,14 @@
         [
           "2026-12-23",
           504
+        ],
+        [
+          "2026-12-26",
+          455
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "9ad04fc3-6949-445b-a777-a0c805ac5ae0:Excellent": {
       "id": "9ad04fc3-6949-445b-a777-a0c805ac5ae0:Excellent",
@@ -3074,7 +3130,7 @@
       "nano": false,
       "grade": "Good",
       "battery": null,
-      "price": 1023,
+      "price": 1007,
       "history": [
         [
           "2026-11-25",
@@ -3127,10 +3183,14 @@
         [
           "2026-12-23",
           1023
+        ],
+        [
+          "2026-12-26",
+          1007
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "971d112f-19a2-434b-982a-e393399d9fd9:Excellent": {
       "id": "971d112f-19a2-434b-982a-e393399d9fd9:Excellent",
@@ -3146,7 +3206,7 @@
       "nano": false,
       "grade": "Excellent",
       "battery": null,
-      "price": 1000,
+      "price": 919,
       "history": [
         [
           "2026-11-25",
@@ -3199,10 +3259,14 @@
         [
           "2026-12-23",
           1000
+        ],
+        [
+          "2026-12-26",
+          919
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "b223cd84-efe0-4092-a0da-728b2f73c5fc:Good": {
       "id": "b223cd84-efe0-4092-a0da-728b2f73c5fc:Good",
@@ -3715,10 +3779,14 @@
         [
           "2026-12-25",
           2299
+        ],
+        [
+          "2026-12-26",
+          2299
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "2264ef6f-0d2c-4cc6-8d1a-21968f77313b:Fair": {
       "id": "2264ef6f-0d2c-4cc6-8d1a-21968f77313b:Fair",
@@ -4083,10 +4151,14 @@
         [
           "2026-12-25",
           999
+        ],
+        [
+          "2026-12-26",
+          999
         ]
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "7d35d1e2-5538-42c2-8c46-0a5466cd4c96:Fair": {
       "id": "7d35d1e2-5538-42c2-8c46-0a5466cd4c96:Fair",
@@ -4338,7 +4410,7 @@
       "nano": false,
       "grade": "Good",
       "battery": null,
-      "price": 1113,
+      "price": 1098,
       "history": [
         [
           "2026-11-26",
@@ -4367,10 +4439,14 @@
         [
           "2026-12-25",
           1113
+        ],
+        [
+          "2026-12-26",
+          1098
         ]
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "946234a9-c96f-417e-a926-51e88c732b47:Excellent": {
       "id": "946234a9-c96f-417e-a926-51e88c732b47:Excellent",
@@ -4699,10 +4775,14 @@
         [
           "2026-12-25",
           4099
+        ],
+        [
+          "2026-12-26",
+          4099
         ]
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "a8aab55f-4401-42cf-a3cc-846910b19f8d:Good": {
       "id": "a8aab55f-4401-42cf-a3cc-846910b19f8d:Good",
@@ -4742,15 +4822,19 @@
       "nano": false,
       "grade": "Fair",
       "battery": null,
-      "price": 629,
+      "price": 538,
       "history": [
         [
           "2026-11-26",
           629
+        ],
+        [
+          "2026-12-26",
+          538
         ]
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-12-26"
     },
     "2e0861d0-a787-4034-9f77-cab773b66dcb:Good": {
       "id": "2e0861d0-a787-4034-9f77-cab773b66dcb:Good",
@@ -4886,7 +4970,7 @@
       "nano": false,
       "grade": "Good",
       "battery": null,
-      "price": 1420,
+      "price": 1749,
       "history": [
         [
           "2026-11-26",
@@ -4899,10 +4983,14 @@
         [
           "2026-12-19",
           1420
+        ],
+        [
+          "2026-12-26",
+          1749
         ]
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2026-12-26"
     },
     "a1a7eeae-c91d-4c06-8ff2-d52fe8067464:Fair": {
       "id": "a1a7eeae-c91d-4c06-8ff2-d52fe8067464:Fair",
@@ -5011,10 +5099,14 @@
         [
           "2026-12-23",
           766
+        ],
+        [
+          "2026-12-26",
+          766
         ]
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "b00f4de2-ee1d-42d5-b440-fd36e80b1665:Good": {
       "id": "b00f4de2-ee1d-42d5-b440-fd36e80b1665:Good",
@@ -5030,7 +5122,7 @@
       "nano": false,
       "grade": "Good",
       "battery": null,
-      "price": 820,
+      "price": 800,
       "history": [
         [
           "2026-11-26",
@@ -5055,10 +5147,14 @@
         [
           "2026-12-18",
           820
+        ],
+        [
+          "2026-12-26",
+          800
         ]
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-26"
     },
     "4d3f4256-6d1d-4c4f-ad8e-4e6e6d25a0c3:Good": {
       "id": "4d3f4256-6d1d-4c4f-ad8e-4e6e6d25a0c3:Good",
@@ -5882,7 +5978,7 @@
       "nano": false,
       "grade": "Fair",
       "battery": null,
-      "price": 1065,
+      "price": 1144,
       "history": [
         [
           "2026-11-28",
@@ -5931,10 +6027,14 @@
         [
           "2026-12-24",
           1065
+        ],
+        [
+          "2026-12-26",
+          1144
         ]
       ],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-26"
     },
     "d5fc0600-7499-452c-a8f5-d95581d41360:Excellent": {
       "id": "d5fc0600-7499-452c-a8f5-d95581d41360:Excellent",
@@ -6182,15 +6282,19 @@
       "nano": false,
       "grade": "Fair",
       "battery": null,
-      "price": 810,
+      "price": 784,
       "history": [
         [
           "2026-11-30",
           810
+        ],
+        [
+          "2026-12-26",
+          784
         ]
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-11-30"
+      "lastSeen": "2026-12-26"
     },
     "64a08696-8c1b-4268-8877-b54703bc146d:Good": {
       "id": "64a08696-8c1b-4268-8877-b54703bc146d:Good",
@@ -6258,7 +6362,7 @@
       "nano": false,
       "grade": "Good",
       "battery": null,
-      "price": 1249,
+      "price": 1164,
       "history": [
         [
           "2026-11-30",
@@ -6271,10 +6375,14 @@
         [
           "2026-12-19",
           1249
+        ],
+        [
+          "2026-12-26",
+          1164
         ]
       ],
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-19"
+      "lastSeen": "2026-12-26"
     },
     "9085390b-e466-4578-8e3c-171b6677ea6b:Fair": {
       "id": "9085390b-e466-4578-8e3c-171b6677ea6b:Fair",
@@ -7071,10 +7179,14 @@
         [
           "2026-12-25",
           1575
+        ],
+        [
+          "2026-12-26",
+          1575
         ]
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "db9dfa5a-3f61-43af-8fa7-12eb2d0138be:Fair": {
       "id": "db9dfa5a-3f61-43af-8fa7-12eb2d0138be:Fair",
@@ -7287,10 +7399,14 @@
         [
           "2026-12-25",
           1679
+        ],
+        [
+          "2026-12-26",
+          1679
         ]
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "87880676-dd76-4e4f-b7c4-2c0c14ed5a3d:Excellent": {
       "id": "87880676-dd76-4e4f-b7c4-2c0c14ed5a3d:Excellent",
@@ -8035,10 +8151,14 @@
         [
           "2026-12-23",
           699
+        ],
+        [
+          "2026-12-26",
+          699
         ]
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "5ba06843-3bbd-4a18-8fd2-4df36e4516f8:Good": {
       "id": "5ba06843-3bbd-4a18-8fd2-4df36e4516f8:Good",
@@ -8463,10 +8583,14 @@
         [
           "2026-12-24",
           2199
+        ],
+        [
+          "2026-12-26",
+          2199
         ]
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-26"
     },
     "97eeef5e-b6b3-41df-80b2-94a913ea0cb0:Premium": {
       "id": "97eeef5e-b6b3-41df-80b2-94a913ea0cb0:Premium",
@@ -9263,10 +9387,14 @@
         [
           "2026-12-23",
           1899
+        ],
+        [
+          "2026-12-26",
+          1899
         ]
       ],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-23"
+      "lastSeen": "2026-12-26"
     },
     "1dcce78e-cd4a-43ad-931e-a975ebb4fb13:Good": {
       "id": "1dcce78e-cd4a-43ad-931e-a975ebb4fb13:Good",
@@ -9395,10 +9523,14 @@
         [
           "2026-12-25",
           2499
+        ],
+        [
+          "2026-12-26",
+          2499
         ]
       ],
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "9ad04fc3-6949-445b-a777-a0c805ac5ae0:Fair": {
       "id": "9ad04fc3-6949-445b-a777-a0c805ac5ae0:Fair",
@@ -9427,10 +9559,14 @@
         [
           "2026-12-25",
           1499
+        ],
+        [
+          "2026-12-26",
+          1499
         ]
       ],
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "0dfd2e16-45be-4594-afaa-ee5a19662985:Good": {
       "id": "0dfd2e16-45be-4594-afaa-ee5a19662985:Good",
@@ -9571,10 +9707,14 @@
         [
           "2026-12-24",
           1599
+        ],
+        [
+          "2026-12-26",
+          1599
         ]
       ],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-26"
     },
     "33953ece-ccb2-4e77-95b3-7b75c0a3f948:Excellent": {
       "id": "33953ece-ccb2-4e77-95b3-7b75c0a3f948:Excellent",
@@ -9599,10 +9739,14 @@
         [
           "2026-12-25",
           1549
+        ],
+        [
+          "2026-12-26",
+          1549
         ]
       ],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-25"
+      "lastSeen": "2026-12-26"
     },
     "9ef00207-1136-45f4-99c3-ade923986e43:Fair": {
       "id": "9ef00207-1136-45f4-99c3-ade923986e43:Fair",
@@ -9703,6 +9847,54 @@
       ],
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-25"
+    },
+    "8948b82c-f746-4be0-a8b0-0758b1dc4acc:Fair:new-battery": {
+      "id": "8948b82c-f746-4be0-a8b0-0758b1dc4acc:Fair:new-battery",
+      "url": "https://www.backmarket.co.uk/en-gb/p/macbook-pro-m1-series/8948b82c-f746-4be0-a8b0-0758b1dc4acc?l=12",
+      "size": 13,
+      "year": 2020,
+      "gen": 1,
+      "tier": "base",
+      "cpu": 8,
+      "gpu": 8,
+      "ram": 8,
+      "ssd": 256,
+      "nano": false,
+      "grade": "Fair",
+      "battery": "new",
+      "price": 478,
+      "history": [
+        [
+          "2026-12-26",
+          478
+        ]
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
+    },
+    "235e18eb-cff4-48d6-af72-5ecd068aa75c:Good": {
+      "id": "235e18eb-cff4-48d6-af72-5ecd068aa75c:Good",
+      "url": "https://www.backmarket.co.uk/en-gb/p/macbook-pro-m2-series/235e18eb-cff4-48d6-af72-5ecd068aa75c?l=11",
+      "size": 13,
+      "year": 2022,
+      "gen": 2,
+      "tier": "base",
+      "cpu": 8,
+      "gpu": 10,
+      "ram": 24,
+      "ssd": 256,
+      "nano": false,
+      "grade": "Good",
+      "battery": null,
+      "price": 999,
+      "history": [
+        [
+          "2026-12-26",
+          999
+        ]
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26"
     }
   },
   "scans": [
@@ -9821,6 +10013,10 @@
     {
       "at": "2026-12-25T14:06:32.571Z",
       "count": 22
+    },
+    {
+      "at": "2026-12-26T13:31:25.909Z",
+      "count": 38
     }
   ]
 }
